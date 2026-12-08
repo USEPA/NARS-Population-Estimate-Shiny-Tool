@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # NARS-Population-Estimate-Shiny-Tool
 
 Repository for Shiny app that serves as a wrapper for spsurvey package used in population estimates for NARS studies. Updated to v. 2.2.0 as of February 2023 to use the updated spsurvey package (v.5.4.1). 
